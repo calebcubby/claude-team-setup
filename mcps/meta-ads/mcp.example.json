@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "meta-ads-mcp": {
+      "command": "/opt/homebrew/bin/meta-ads-mcp",
+      "args": [],
+      "env": {
+        "META_ACCESS_TOKEN": "YOUR_TOKEN_HERE"
+      }
+    }
+  }
+}
